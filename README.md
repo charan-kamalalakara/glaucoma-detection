@@ -1,4 +1,4 @@
-# AI-Based Glaucoma Detection System using CNN and CDR
+# Glaucoma Detection System using CNN and CDR
 
 ## 📌 Project Overview
 Glaucoma is a chronic eye disease that damages the optic nerve and can lead to irreversible blindness if not detected early. One of the major challenges in glaucoma diagnosis is the absence of noticeable symptoms in early stages.
