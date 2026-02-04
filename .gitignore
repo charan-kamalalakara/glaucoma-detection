@@ -1,0 +1,13 @@
+# Dataset (DO NOT PUSH)
+dataset/
+
+# Virtual environments
+venv/
+venv_tf/
+
+# Large files
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
